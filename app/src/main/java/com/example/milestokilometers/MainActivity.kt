@@ -63,7 +63,7 @@ fun MilesToKilometers(modifier: Modifier = Modifier){
     ) {
         // app title
         Text(
-            modifier = Modifier.padding(bottom = 16.dp),
+            modifier = Modifier.padding(bottom = 16.dp, top = 20.dp),
             text = stringResource(R.string.app_name),
             style = MaterialTheme.typography.headlineMedium,
             fontWeight = FontWeight.Bold,
