@@ -4,6 +4,7 @@ import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
+import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.padding
@@ -51,12 +52,13 @@ fun MilesToKilometers(modifier: Modifier = Modifier){
     val milesInput: Float? = userInput.toFloatOrNull()
     val kilometers: Double? = milesInput
         ?.takeIf { it > 0 }
-        ?.times(1.61)
+        ?.times(1.609)
     // for vertical component alignment
     Column(
         modifier = modifier
             .fillMaxSize()
-            .padding(top = 24.dp),
+            .padding(top = 24.dp)
+            .background(Color.White),
         horizontalAlignment = Alignment.CenterHorizontally
     ) {
         // app title
@@ -78,7 +80,7 @@ fun MilesToKilometers(modifier: Modifier = Modifier){
         )
         // result string
         // if kilometers are not null display kilometers, otherwise prompt user to enter distance in miles
-        if (kilometers !== null){
+        if (kilometers != null){
             Text(text = stringResource(R.string.result, kilometers),
                 modifier = Modifier.align(Alignment.Start).padding(start = 65.dp),
                 style = MaterialTheme.typography.headlineSmall,
