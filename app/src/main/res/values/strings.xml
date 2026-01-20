@@ -1,3 +1,5 @@
 <resources>
     <string name="app_name">Miles to Kilometers</string>
+    <string name="result">%.2f</string>
+    <string name="miles">Miles</string>
 </resources>
